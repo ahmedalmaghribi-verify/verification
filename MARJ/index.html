@@ -16,146 +16,141 @@ font-family:Arial,sans-serif;
 }
 
 body{
-background:
-linear-gradient(
-135deg,
-#000000 0%,
-#111111 40%,
-#8f6b29 100%
-);
+background:#ffffff;
 min-height:100vh;
 display:flex;
 justify-content:center;
 align-items:center;
 padding:20px;
-color:white;
 }
 
 .card{
 width:100%;
 max-width:500px;
-background:rgba(255,255,255,0.05);
-backdrop-filter:blur(12px);
-border:1px solid rgba(212,175,55,.3);
+background:#fff;
 border-radius:25px;
-padding:35px;
+padding:30px;
 text-align:center;
-box-shadow:0 0 40px rgba(212,175,55,.15);
+box-shadow:0 10px 35px rgba(0,0,0,.08);
+border:1px solid #eee;
 }
 
 .logo{
-width:120px;
-margin-bottom:20px;
+width:140px;
+display:block;
+margin:0 auto 20px;
+}
+
+.product-image{
+width:220px;
+max-width:100%;
+display:block;
+margin:0 auto 20px;
+}
+
+.brand{
+font-size:14px;
+letter-spacing:2px;
+color:#777;
+margin-bottom:10px;
 }
 
 .product{
 font-size:38px;
 font-weight:700;
-letter-spacing:4px;
-color:#d4af37;
-margin-bottom:10px;
-}
-
-.subtitle{
-color:#ddd;
-margin-bottom:30px;
+letter-spacing:6px;
+color:#b8860b;
+margin-bottom:15px;
 }
 
 .loader{
-font-size:22px;
-margin:25px 0;
-color:#d4af37;
+font-size:20px;
 font-weight:bold;
+color:#b8860b;
+padding:20px;
 }
 
 .result{
 display:none;
-animation:fadeIn .8s ease;
 }
 
-.badge{
+.checkmark{
 width:90px;
 height:90px;
 border-radius:50%;
-background:#24b35a;
+background:#22c55e;
+color:white;
+font-size:50px;
 display:flex;
 justify-content:center;
 align-items:center;
-font-size:45px;
-margin:0 auto 20px auto;
+margin:0 auto 20px;
 }
 
 .status{
 font-size:28px;
 font-weight:bold;
-color:#24b35a;
-margin-bottom:10px;
+color:#22c55e;
+margin-bottom:20px;
 }
 
-.info{
-background:rgba(255,255,255,.08);
+.info-card{
+background:#f8f8f8;
 padding:15px;
 border-radius:15px;
-margin:15px 0;
+margin:12px 0;
 }
 
 .label{
 font-size:12px;
-color:#c7c7c7;
+color:#666;
 margin-bottom:5px;
 }
 
 .value{
 font-size:18px;
 font-weight:bold;
+color:#222;
 }
 
 .website-btn{
 display:inline-block;
-margin-top:25px;
-padding:14px 24px;
-background:#d4af37;
-color:black;
-font-weight:bold;
-border-radius:12px;
+margin-top:20px;
+padding:14px 28px;
+background:#b8860b;
+color:white;
 text-decoration:none;
+border-radius:10px;
+font-weight:bold;
 }
 
 .website-btn:hover{
-background:#f4ce6b;
+background:#9b7200;
 }
 
 .footer{
-margin-top:25px;
+margin-top:20px;
+color:#888;
 font-size:12px;
-color:#aaa;
-}
-
-@keyframes fadeIn{
-from{
-opacity:0;
-transform:translateY(20px);
-}
-to{
-opacity:1;
-transform:translateY(0);
-}
 }
 
 </style>
 </head>
+
 <body>
 
 <div class="card">
 
-<img src="logo.png" class="logo" alt="Logo">
+<img src="logo.jpg" class="logo" alt="Ahmed Al Maghribi">
+
+<img src="marj.jpg" class="product-image" alt="MARJ">
+
+<div class="brand">
+AHMED AL MAGHRIBI
+</div>
 
 <div class="product">
 MARJ
-</div>
-
-<div class="subtitle">
-Premium Fragrance Authentication System
 </div>
 
 <div id="loader" class="loader">
@@ -164,36 +159,37 @@ Verifying Product...
 
 <div id="result" class="result">
 
-<div class="badge">✓</div>
+<div class="checkmark">
+✓
+</div>
 
 <div class="status">
 AUTHENTIC PRODUCT
 </div>
 
-<div class="info">
+<div class="info-card">
 <div class="label">Verification Status</div>
 <div class="value">Passed Successfully</div>
 </div>
 
-<div class="info">
+<div class="info-card">
 <div class="label">Brand</div>
 <div class="value">Ahmed Al Maghribi</div>
 </div>
 
-<div class="info">
-<div class="label">Product</div>
+<div class="info-card">
+<div class="label">Product Name</div>
 <div class="value">MARJ</div>
 </div>
 
-<a
-class="website-btn"
+<a class="website-btn"
 href="https://ksa.ahmedalmaghribi.com/ar"
 target="_blank">
 Visit Official Website
 </a>
 
 <div class="footer">
-Official Authentication Page
+Official Product Authentication Page
 </div>
 
 </div>
@@ -204,9 +200,9 @@ Official Authentication Page
 
 setTimeout(function(){
 
-document.getElementById('loader').style.display='none';
+document.getElementById("loader").style.display="none";
 
-document.getElementById('result').style.display='block';
+document.getElementById("result").style.display="block";
 
 },2000);
 
